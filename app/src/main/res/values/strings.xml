@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">IT Service Reservation</string>
+    <string name="select_device_title">Select Device for Service</string>
+    <string name="device_computer">Computer</string>
+    <string name="device_computer_desc">Desktop or laptop PC</string>
+    <string name="device_phone">Smartphone</string>
+    <string name="device_phone_desc">Mobile phone or tablet</string>
+    <string name="device_printer">Printer</string>
+    <string name="device_printer_desc">Inkjet or laser printer</string>
+
+    <string name="title_reservation">Service Reservation</string>
+    <string name="selected_device_label">Selected Device: %s</string>
+
+    <string name="section_contact_info">Contact Information</string>
+    <string name="hint_name">Full Name</string>
+    <string name="hint_email">Email Address</string>
+    <string name="hint_phone">Phone Number</string>
+
+    <string name="section_device_info">Device &amp; Issue Details</string>
+    <string name="service_type_label">Service Type</string>
+    <string name="hint_problem">Describe the issue or symptoms…</string>
+
+    <string name="section_appointment">Appointment Date &amp; Time</string>
+    <string name="btn_select_date">Select Date</string>
+    <string name="btn_select_time">Select Time</string>
+    <string name="date_label">Date: Not selected</string>
+    <string name="time_label">Time: Not selected</string>
+
+    <string name="section_contact_method">Preferred Contact Method</string>
+    <string name="radio_email">Email</string>
+    <string name="radio_phone">Phone Call</string>
+    <string name="radio_sms">SMS</string>
+    <string name="toast_contact_changed">Contact method set to: %s</string>
+
+    <string name="btn_confirm_reservation">Confirm Reservation</string>
+
+    <string name="error_empty_fields">Please fill in all required fields.</string>
+    <string name="error_date_time">Please select both appointment date and time.</string>
+    <string name="error_date_past">The appointment date cannot be in the past.</string>
+    <string name="error_contact_method">Please select a preferred contact method.</string>
+
+    <string name="dialog_title">Reservation Summary</string>
+    <string name="dialog_message">Please review your reservation details:\n\nDevice: %s\nService Type: %s\nName: %s\nEmail: %s\nPhone: %s\nProblem: %s\nDate: %s\nTime: %s\nContact via: %s</string>
+    <string name="dialog_confirm">Confirm</string>
+    <string name="dialog_cancel">Cancel</string>
+
+    <string name="toast_success">Reservation successfully submitted!</string>
+
+    <string name="desc_computer">Computer icon</string>
+    <string name="desc_phone">Smartphone icon</string>
+    <string name="desc_printer">Printer icon</string>
+
+    <string-array name="service_types">
+        <item>Diagnostics</item>
+        <item>Repair</item>
+        <item>Upgrade</item>
+        <item>Other</item>
+    </string-array>
+</resources>
